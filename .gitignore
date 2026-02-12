@@ -1,0 +1,8 @@
+node_modules
+playwright-report
+playwright-report/
+test-results
+test-results/
+.env
+.DS_Store
+storageState.json

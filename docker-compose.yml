@@ -1,0 +1,11 @@
+services:
+  tests:
+    build: .
+    container_name: wikipedia-lang-switch
+    env_file:
+      - .env
+    volumes:
+      - ./playwright-report:/app/playwright-report
+      - ./test-results:/app/test-results
+      - ./storageState.json:/app/storageState.json
+    command: ["npx", "playwright", "test", "--project=e2e", "--reporter=html"]

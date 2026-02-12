@@ -1,0 +1,22 @@
+{
+  "name": "wikipedia-lang-switch",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test --project=e2e",
+    "test:setup": "playwright test --project=setup --headed",
+    "test:headed": "playwright test --project=e2e --headed",
+    "test:debug": "playwright test --project=e2e --debug",
+    "docker:up": "docker compose up --build --abort-on-container-exit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "@types/node": "^25.2.3",
+    "dotenv": "^17.2.4"
+  }
+}
